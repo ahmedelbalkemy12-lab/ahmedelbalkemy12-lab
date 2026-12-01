@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="name tagline">
+  <title id="name">Eng. Ahmed Elbalkemy</title>
+  <desc id="tagline">Websites, online stores and AI automation</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8398c6" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="#141e32"/>
+  <svg x="714" y="0" width="286" height="260" viewBox="0 0 286 260">
+    <rect width="286" height="260" fill="url(#grid)"/>
+    <g transform="translate(34 53)" stroke-linejoin="bevel" fill="none">
+      <g stroke="#526dba" stroke-width="2">
+        <path d="M0 151 66 4h33l66 147h-34l-13-31H52l-14 31z"/>
+        <path d="M49 151 115 4h103l-12 27h-71l-15 33h66l-12 27h-66l-14 33h74l-12 27z"/>
+      </g>
+      <g transform="translate(0 -5)" stroke="#c2d1ff" stroke-width="3">
+        <path d="m7 148 63-141h23l63 141m-124-33h90"/>
+        <path d="M215 7h-95L57 148h107m-78-69h94"/>
+      </g>
+    </g>
+  </svg>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="45" y="66" fill="#bdcdfb" font-size="25" font-weight="600" letter-spacing="2">ENG.</text>
+    <text x="42" y="149" fill="#f9f8f4" font-size="76" font-weight="700" letter-spacing="-3">Ahmed Elbalkemy</text>
+    <text x="46" y="209" fill="#d6dce9" font-size="29">Websites, online stores &amp; AI automation</text>
+  </g>
+</svg>
